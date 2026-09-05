@@ -1,0 +1,22 @@
+{
+  "plataformas": [
+    {
+      "nombre": "Mistral AI",
+      "endpoint": "https://api.mistral.ai/v1",
+      "api_key": "HyMUE1gpBXUoBwUnMitBMAQCFQknOj4bZkJ3ZSYNByw=",
+      "modelos": ["mistral-small-latest", "ministral-8b-latest", "ministral-14b-latest", "open-mistral-nemo"]
+    },
+    {
+      "nombre": "Groq",
+      "endpoint": "https://api.groq.com/openai/v1",
+      "api_key": "KRYGNC8zC1kgEzsvM15NMB4qBwQGKR1fZXdWTyxWKzI+ASBuDxwsWhU0EkRZUEIqKStKdEtfWgY=",
+      "modelos": ["openai/gpt-oss-120b"]
+    },
+    {
+      "nombre": "Cerebras",
+      "endpoint": "https://api.cerebras.ai/v1",
+      "api_key": "LRYGRh01I1RwIyUGVwgPQgoGECgJURBUAElYT3tcVQEEL3BOJHo2VhMJDxcdURB+CwEDQw==",
+      "modelos": []
+    }
+  ]
+}
