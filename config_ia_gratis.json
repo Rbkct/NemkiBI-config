@@ -3,7 +3,7 @@
     {
       "nombre": "Mistral AI",
       "endpoint": "https://api.mistral.ai/v1",
-      "api_key": "ORMHMSsjEFozfCwsDCI/HREXISoRUEdhVAlHXgsLNQE=",
+      "api_key": "IxYZGQUdAmYmGXMYWSIQTQoIBQoLBj5GZ1x+DhYAWC8uMCN8FQUeWgsALR85",
       "modelos": [
         "mistral-small-latest",
         "mistral-small-2603",
