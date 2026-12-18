@@ -1,22 +1,40 @@
 {
   "plataformas": [
     {
-      "nombre": "Mistral AI",
-      "endpoint": "https://api.mistral.ai/v1",
-      "api_key": "IxYZGQUdAmYmGXMYWSIQTQoIBQoLBj5GZ1x+DhYAWC8uMCN8FQUeWgsALR85",
+      "nombre": "OpenRouter",
+      "endpoint": "https://openrouter.ai/api/v1",
+      "api_key": "PQ5ABBtvPxxvKnkIAl5ORV1WQy0CB0IYCgJXAHdUCQ8Md3sfdy8kWwcKQBJQABYqUgAQGgtSVlB+AQ9SWyd8TCFwcF0EVRsRCg==",
       "modelos": [
-        "mistral-small-latest",
-        "mistral-small-2603",
-        "ministral-8b-latest",
-        "ministral-14b-latest",
-        "open-mistral-nemo"
-      ]
+        "nvidia/nemotron-3.5-super-vl:free",
+        "nvidia/nemotron-3-ultra-550b-a55b:free"
+      ],
+      "extra_body": {
+        "reasoning": {
+          "enabled": false
+        }
+      }
+    },
+    {
+      "nombre": "Z.ai",
+      "endpoint": "https://api.z.ai/api/paas/v4",
+      "api_key": "fFMPWVokeBQhKCNdVV9BEgsFRClUAUJOAwlUVXdSWQ9HAC5jcDwsBTFYLjhZUCEEGQ==",
+      "modelos": [
+        "glm-4.7-flash",
+        "glm-4.5-flash"
+      ],
+      "extra_body": {
+        "thinking": {
+          "type": "disabled"
+        }
+      }
     },
     {
       "nombre": "Groq",
       "endpoint": "https://api.groq.com/openai/v1",
       "api_key": "KRYGNA0XLFUJBRNXGV4qESwSIwY3CiAaZXdWTyxWKzIuADMUFBoWLVALSk0FIRAWAxU0W2gJX0w=",
-      "modelos": ["openai/gpt-oss-120b"]
+      "modelos": [
+        "openai/gpt-oss-120b"
+      ]
     },
     {
       "nombre": "Cerebras",
